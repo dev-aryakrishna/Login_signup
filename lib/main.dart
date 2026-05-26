@@ -108,7 +108,7 @@ bool isHidden = true;
                     setState(() {
                       isHidden = !isHidden;
                     });
-                  }, icon: icon),
+                  }, icon: Icon(isHidden)),
                   
                   border: OutlineInputBorder(
                     borderRadius: BorderRadius.circular(20),
